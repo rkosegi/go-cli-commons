@@ -27,6 +27,6 @@ jobs:
     permissions:
       pull-requests: write
       issues: write
-    uses: rkosegi/github-workflows/.github/workflows/labeler.yaml@6b051e22fcf9056ff77e553d6307a6d9b361b438 # v0.0.7
+    uses: rkosegi/github-workflows/.github/workflows/labeler.yaml@3f94b45bdf0a73674977a47fb1c268edbb276f4b # v0.0.21
     secrets:
       token: ${{ secrets.GITHUB_TOKEN }}
