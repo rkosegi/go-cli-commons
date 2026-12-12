@@ -7,7 +7,7 @@ require (
 	github.com/kaptinlin/jsonschema v0.9.10
 	github.com/olekukonko/tablewriter v1.1.5
 	github.com/rkosegi/yaml-toolkit v1.0.70
-	github.com/samber/lo v1.53.0
+	github.com/samber/lo v1.38.1-0.20261206181053-9996d8ff5bfc
 	github.com/stretchr/testify v1.12.1
 	go.yaml.in/yaml/v4 v4.0.0
 )
