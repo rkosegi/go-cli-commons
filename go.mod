@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/adrg/xdg v0.5.3
-	github.com/kaptinlin/jsonschema v0.9.12
+	github.com/kaptinlin/jsonschema v0.9.14
 	github.com/olekukonko/tablewriter v1.1.5
 	github.com/rkosegi/yaml-toolkit v1.0.70
 	github.com/samber/lo v1.38.1-0.20261206181053-9996d8ff5bfc
